@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-card {
+    background-color: #d3d3d3;
+    box-shadow: 10px 10px 5px gray;
+    border-radius: 10px;
+    padding: 20px;
+    width: 430px;
+    height: 495px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 12.5px solid transparent;
+    border-image-source: url(border-image.png);
+    border-image-repeat: round;
+    border-image-slice: 25%;
+}
+
+.divimg {
+    width: 100%;
+    object-fit: contain;
+    height: 97%;
+}
+
+.product-description {
+    height: 120px;
+    text-align: left;
+    overflow-y: scroll;
+    font-size: 19px;
+    font-family: "Playfair Display", serif;
+    font-weight: 500;
+}
+
+.img-container {
+    width: 100%;
+    height: 205px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-title {
+    padding: 17px 0px;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.product-price {
+    font-size: 21px;
+}
